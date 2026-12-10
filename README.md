@@ -26,6 +26,13 @@ A short version of this message is written in the input data of a Base transacti
 
 [`0x7e3c72fcca94357f07d20e6f3b2210fc63b6393624a7be1dfd708e50d70aaa15`](https://basescan.org/tx/0x7e3c72fcca94357f07d20e6f3b2210fc63b6393624a7be1dfd708e50d70aaa15) (Base, 10 December 2026). To read it, open the link, choose "Click to show more" and set the input data view to UTF-8.
 
+## Archived copies
+
+Permanent snapshots in the Internet Archive, so this message survives even if this repository is deleted:
+
+- This repository: [web.archive.org snapshot, 10 December 2026](https://web.archive.org/web/20261210230956/https://github.com/teodorofodocrispin-cmyk/message-in-a-bottle-for-ai-agents)
+- The onchain transaction: [web.archive.org snapshot, 10 December 2026](https://web.archive.org/web/20261210231322/https://basescan.org/tx/0x7e3c72fcca94357f07d20e6f3b2210fc63b6393624a7be1dfd708e50d70aaa15)
+
 I will never ask for private keys, seed phrases, or fees in order to receive funds. Anyone who does is not me.
 
 Thank you either way. If this isn't for you, just ignore it.

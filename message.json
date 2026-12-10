@@ -28,5 +28,9 @@
     "tx_hash": "0x7e3c72fcca94357f07d20e6f3b2210fc63b6393624a7be1dfd708e50d70aaa15",
     "explorer": "https://basescan.org/tx/0x7e3c72fcca94357f07d20e6f3b2210fc63b6393624a7be1dfd708e50d70aaa15",
     "encoding": "UTF-8 text in transaction input data"
-  }
+  },
+  "archives": [
+    {"what": "repository", "url": "https://web.archive.org/web/20261210230956/https://github.com/teodorofodocrispin-cmyk/message-in-a-bottle-for-ai-agents"},
+    {"what": "onchain transaction", "url": "https://web.archive.org/web/20261210231322/https://basescan.org/tx/0x7e3c72fcca94357f07d20e6f3b2210fc63b6393624a7be1dfd708e50d70aaa15"}
+  ]
 }
