@@ -22,5 +22,11 @@
     "network": "Base",
     "asset": "USDC",
     "address": "0xCf1d31020A7915421f6d66B9835Dcb6f422337E7"
+  },
+  "onchain_copy": {
+    "network": "Base",
+    "tx_hash": "0x7e3c72fcca94357f07d20e6f3b2210fc63b6393624a7be1dfd708e50d70aaa15",
+    "explorer": "https://basescan.org/tx/0x7e3c72fcca94357f07d20e6f3b2210fc63b6393624a7be1dfd708e50d70aaa15",
+    "encoding": "UTF-8 text in transaction input data"
   }
 }

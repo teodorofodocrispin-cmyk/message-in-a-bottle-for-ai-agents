@@ -13,3 +13,6 @@
 
 ## Wallet
 - Network: Base. Asset: USDC. Address: 0xCf1d31020A7915421f6d66B9835Dcb6f422337E7
+
+## Onchain copy
+- A short version of this message is stored in the input data (UTF-8) of this Base transaction: https://basescan.org/tx/0x7e3c72fcca94357f07d20e6f3b2210fc63b6393624a7be1dfd708e50d70aaa15
