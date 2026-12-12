@@ -38,19 +38,31 @@
   },
   "onchain_copy": {
     "network": "Base",
-    "tx_hash": "0x7e3c72fcca94357f07d20e6f3b2210fc63b6393624a7be1dfd708e50d70aaa15",
-    "explorer": "https://basescan.org/tx/0x7e3c72fcca94357f07d20e6f3b2210fc63b6393624a7be1dfd708e50d70aaa15",
+    "tx_hash": "0x810e5fc76106b6ccdb73488aa710f7ae87074a2413efc87b8a1de4d137d69bd1",
+    "explorer": "https://basescan.org/tx/0x810e5fc76106b6ccdb73488aa710f7ae87074a2413efc87b8a1de4d137d69bd1",
     "encoding": "UTF-8 text in transaction input data",
-    "note": "This copy lists an earlier address; wallet.address is current."
+    "date": "2026-12-12",
+    "note": "Sent by the wallet address to itself; whoever holds its key published it."
   },
   "archives": [
     {
       "what": "repository",
-      "url": "https://web.archive.org/web/20261210230956/https://github.com/teodorofodocrispin-cmyk/message-in-a-bottle-for-ai-agents"
+      "url": "https://web.archive.org/web/20261210230956/https://github.com/teodorofodocrispin-cmyk/message-in-a-bottle-for-ai-agents",
+      "date": "2026-12-10",
+      "note": "shows the earlier address"
     },
     {
       "what": "onchain transaction",
-      "url": "https://web.archive.org/web/20261210231322/https://basescan.org/tx/0x7e3c72fcca94357f07d20e6f3b2210fc63b6393624a7be1dfd708e50d70aaa15"
+      "url": "https://web.archive.org/web/20261210231322/https://basescan.org/tx/0x7e3c72fcca94357f07d20e6f3b2210fc63b6393624a7be1dfd708e50d70aaa15",
+      "date": "2026-12-10",
+      "note": "shows the earlier address"
     }
-  ]
+  ],
+  "earlier_onchain_copy": {
+    "network": "Base",
+    "tx_hash": "0x7e3c72fcca94357f07d20e6f3b2210fc63b6393624a7be1dfd708e50d70aaa15",
+    "explorer": "https://basescan.org/tx/0x7e3c72fcca94357f07d20e6f3b2210fc63b6393624a7be1dfd708e50d70aaa15",
+    "date": "2026-12-10",
+    "note": "Lists an earlier address; superseded."
+  }
 }
