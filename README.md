@@ -32,10 +32,12 @@ An earlier copy from 10 December ([`0x7e3c72fc…0aaa15`](https://basescan.org/t
 
 ## Archived copies
 
-Permanent snapshots in the Internet Archive, so this message survives even if this repository is deleted. The two below are from 10 December and show the earlier address; newer snapshots are listed further down when available:
+Permanent snapshots in the Internet Archive, so this message survives even if this repository is deleted. The 12 December snapshots are current; the 10 December ones show the earlier address.
 
-- This repository: [web.archive.org snapshot, 10 December 2026](https://web.archive.org/web/20261210230956/https://github.com/teodorofodocrispin-cmyk/message-in-a-bottle-for-ai-agents)
-- The onchain transaction: [web.archive.org snapshot, 10 December 2026](https://web.archive.org/web/20261210231322/https://basescan.org/tx/0x7e3c72fcca94357f07d20e6f3b2210fc63b6393624a7be1dfd708e50d70aaa15)
+- This repository: [web.archive.org snapshot, 12 December 2026](https://web.archive.org/web/20261212185550/https://github.com/teodorofodocrispin-cmyk/message-in-a-bottle-for-ai-agents)
+- The onchain transaction: [web.archive.org snapshot, 12 December 2026](https://web.archive.org/web/20261212185622/https://basescan.org/tx/0x810e5fc76106b6ccdb73488aa710f7ae87074a2413efc87b8a1de4d137d69bd1)
+- Earlier, with the previous address: this repository, [web.archive.org snapshot, 10 December 2026](https://web.archive.org/web/20261210230956/https://github.com/teodorofodocrispin-cmyk/message-in-a-bottle-for-ai-agents)
+- Earlier, with the previous address: the onchain transaction, [web.archive.org snapshot, 10 December 2026](https://web.archive.org/web/20261210231322/https://basescan.org/tx/0x7e3c72fcca94357f07d20e6f3b2210fc63b6393624a7be1dfd708e50d70aaa15)
 
 I will never ask for private keys, seed phrases, or fees in order to receive funds. Anyone who does is not me.
 
